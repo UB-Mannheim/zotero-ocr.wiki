@@ -6,7 +6,7 @@ Feel free to add more information if you have found a better solution in your ca
 
 ## Windows
 
-1. Got to https://github.com/oschwartz10612/poppler-windows
+1. Go to https://github.com/oschwartz10612/poppler-windows
 2. Navigate there to the latest release
 3. Download the zip
 4. Unzip and save the files in a new folder
