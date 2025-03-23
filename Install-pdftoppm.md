@@ -10,7 +10,7 @@ Feel free to add more information if you have found a better solution in your ca
 2. Navigate there to the latest release
 3. Download the zip
 4. Unzip and save the files in a new folder
-5. Adjust in the preferences of the Zotero OCR plugin the location of pdftoppm
+5. After you have installed the Zotero OCR plugin, adjust the location of pdftoppm in your settings
 
 ## macOS
 
