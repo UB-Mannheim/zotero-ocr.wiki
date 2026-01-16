@@ -1,5 +1,5 @@
 Installing pdftoppm from [poppler tools](https://poppler.freedesktop.org/) is a requirement for the Zotero OCR plugin.
-However, this can be quite challenging and it depends on your operating system you are working on.
+However, this can be more or less complex depending on your operating system.
 This page contains some hints and experience of how this can be done.
 Feel free to add more information if you have found a better solution in your case or the information here is to sparse.
 
